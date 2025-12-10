@@ -7,8 +7,7 @@ The file "CY08MSP_STU_QQQ.SAV" points to is the student questionnaire file from 
 3. analyze_coefficients.ipynb (Analyze the coefficients)
 
 # OTHER FILES:
-- LANGN_codes.csv and LANGTEST_codes.csv: codes to convert values from numeric code to actual language for these columns
-- Outputs: pisa_coefficients.csv (output from build_logreg_models.ipynb); pisa_metadata json;
+- Outputs: pisa_coefficients.csv (output from build_logreg_models.ipynb); pisa_metadata run information json;
 - LICENSE
 
 # Required modules for imports:
